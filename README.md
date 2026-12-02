@@ -14,7 +14,9 @@ A Windows app that sends `.pkg` files from your PC to a jailbroken PS4 over your
 - Split games (`Game_0.pkg`, `Game_1.pkg`, ...) are grouped and sent together.
 - **Send all**, **Send selected**, or **Send selected as one game**.
 - Status pill in the header shows whether the PS4 is reachable.
-- Installs the bundled PS4 PKG Installer onto the console through GoldHEN's FTP server, so the first setup needs no USB stick.
+- **Install via GoldHEN** (the green lightning icon in the header) copies the bundled PS4 PKG Installer straight into GoldHEN's package folder over FTP. This is the first-setup step: no USB stick, and no app needed on the console yet.
+
+![Install via GoldHEN](assets/screenshot-goldhen.png)
 
 ## Requirements
 
@@ -26,11 +28,11 @@ A Windows app that sends `.pkg` files from your PC to a jailbroken PS4 over your
 
 1. Run `PS4 PKG Sender.exe`.
 2. Open **Connection settings** (the gear icon) and enter the PS4's IP address.
-3. Click the **GoldHEN** icon in the header, then **Install PS4 PKG Installer**. The package is copied to `/data/pkg` on the console over FTP (port 2121, anonymous login).
+3. Click the green lightning icon in the header to open **Install via GoldHEN**, then press **Install PS4 PKG Installer**. The package is copied to `/data/pkg` on the console over FTP (port 2121, anonymous login).
 4. On the PS4: **Settings > Debug Settings > Package Installer**, set **Package Source** to `Hdd [hdd:/data/pkg/]`, select the package and press X.
 5. Start PS4 PKG Installer from the home screen and leave it running.
 
-The same GoldHEN window installs any other `.pkg` the same way.
+The window lists the same PS4-side steps under "On the PS4, once a transfer finishes". After that, the regular **Send** buttons work.
 
 ## Sending packages
 
